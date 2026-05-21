@@ -1,0 +1,376 @@
+school_name,borough,building_code,average_math,average_reading,average_writing,percent_tested
+New Explorations into Science Technology and Math High School,Manhattan,M022,657,601,601,
+Essex Street Academy,Manhattan,M445,395,411,387,78.9
+Lower Manhattan Arts Academy,Manhattan,M445,418,428,415,65.1
+High School for Dual Language and Asian Studies,Manhattan,M445,613,453,463,95.9
+Henry Street School for International Studies,Manhattan,M056,410,406,381,59.7
+Bard High School Early College,Manhattan,M097,634,641,639,70.8
+Urban Assembly Academy of Government and Law,Manhattan,M445,389,395,381,80.8
+Marta Valle High School,Manhattan,M025,438,413,394,35.6
+University Neighborhood High School,Manhattan,M446,437,355,352,69.9
+New Design High School,Manhattan,M445,381,396,372,73.7
+Pace High School,Manhattan,M131,430,435,427,87.8
+High School for Health Professions and Human Services,Manhattan,M475,452,445,430,86.9
+High School for Language and Diplomacy,Manhattan,M460,446,433,411,70.2
+International High School at Union Square,Manhattan,M460,403,330,316,53.2
+Institute for Collaborative Education,Manhattan,M475,501,550,541,78.6
+Gramercy Arts High School,Manhattan,M460,446,459,455,79.6
+Urban Assembly New York Harbor School,Manhattan,M877,446,453,428,78.8
+Richard R. Green High School of Teaching,Manhattan,M282,411,415,409,60.0
+Millennium High School,Manhattan,M824,577,560,567,94.0
+Urban Assembly School of Business for Young Women,Manhattan,M282,418,420,417,
+Murray Hill Academy,Manhattan,M282,393,380,364,27.0
+Manhattan/Hunter Science High School,Manhattan,M097,598,555,572,96.2
+High School for Math Science and Engineering at City College,Manhattan,M097,720,574,574,91.3
+Talent Unlimited High School,Manhattan,M440,418,440,436,76.3
+Murry Bergtraum High School for Business Careers,Manhattan,M440,378,355,356,
+Norman Thomas High School,Manhattan,M440,406,376,365,72.0
+High School of Fashion Industries,Manhattan,M440,411,428,421,57.0
+School of the Future High School,Manhattan,M440,492,511,515,78.7
+East Side Community High School,Manhattan,M390,428,415,409,57.0
+Manhattan Comprehensive Night and Day High School,Manhattan,M440,371,365,360,
+Chelsea Career and Technical Education High School,Manhattan,M440,363,348,332,
+Food and Finance High School,Manhattan,M440,410,409,401,68.0
+Landmark High School,Manhattan,M450,387,407,399,
+Manhattan Village Academy,Manhattan,M450,486,494,474,79.5
+Facing History School,Manhattan,M462,391,418,424,68.7
+Humanities Preparatory Academy,Manhattan,M462,472,479,477,45.8
+Professional Performing Arts High School,Manhattan,M450,422,489,493,55.4
+Fiorello H. LaGuardia High School of Music & Art and Performing Arts,Manhattan,M485,491,571,578,
+A. Philip Randolph Campus High School,Manhattan,M438,440,413,394,77.6
+Harlem Village Academy High School,Manhattan,M149,400,413,401,
+Thurgood Marshall Academy,Manhattan,M149,364,367,363,59.4
+Democracy Prep Harlem High School,Manhattan,M975,416,405,391,86.8
+KIPP NYC College Prep High School,Manhattan,M149,397,398,394,94.0
+Wadleigh Secondary School for the Performing & Visual Arts,Manhattan,M175,340,380,369,
+George Washington Educational Campus,Manhattan,M147,413,398,386,52.0
+Gregorio Luperon High School for Science and Mathematics,Manhattan,M147,424,352,342,93.0
+Academy for Social Action A College Board School,Manhattan,M519,384,383,361,60.0
+International Baccalaureate School at Dewey,Manhattan,M519,443,476,470,82.5
+W. Haywood Burns School,Manhattan,M327,305,352,332,
+Inwood Academy for Leadership Charter School,Manhattan,M327,376,390,374,88.5
+City College Academy of the Arts,Manhattan,M060,391,404,388,58.7
+Bread and Roses Integrated Arts High School,Manhattan,M515,353,367,362,75.0
+Washington Heights Expeditionary Learning School,Manhattan,M515,411,428,427,67.3
+Life Academy High School for Film and Music,Manhattan,M060,345,367,353,
+Incarnation School,Manhattan,M060,378,380,364,
+Global Technology Preparatory,Manhattan,M060,349,354,342,71.1
+Marble Hill High School for International Studies,Manhattan,M515,409,393,381,74.1
+High School of American Studies at Lehman College,Bronx,X445,588,588,584,91.9
+Pelham Preparatory Academy,Bronx,X445,387,413,407,58.2
+Herbert H. Lehman High School,Bronx,X600,396,380,368,71.0
+Theodore Roosevelt High School,Bronx,X010,374,358,347,70.6
+John F. Kennedy High School,Bronx,X010,371,358,350,73.4
+Harry S. Truman High School,Bronx,X010,374,359,347,67.3
+Bronx High School of Business,Bronx,X010,372,363,353,49.7
+High School for Teaching and the Professions,Bronx,X010,369,386,379,72.5
+Wings Academy,Bronx,X010,367,370,360,60.7
+New Visions Charter High School for Advanced Math and Science II,Bronx,X445,407,383,371,100.0
+Validus Preparatory Academy,Bronx,X445,386,384,380,73.0
+Celia Cruz Bronx High School of Music,Bronx,X445,360,373,366,71.2
+Marble Hill School for International Studies,Bronx,X445,379,379,365,81.9
+Monroe Academy for Visual Arts and Design,Bronx,X270,365,365,349,
+Bronx Theatre High School,Bronx,X270,370,385,375,54.8
+High School for Violin and Dance,Bronx,X270,357,370,358,61.7
+Bronx Academy of Letters,Bronx,X510,369,385,374,49.4
+Bronx International High School,Bronx,X510,362,311,293,89.2
+South Bronx High School,Bronx,X270,353,338,319,
+Banana Kelly High School,Bronx,X079,358,355,333,73.0
+New Explorers High School,Bronx,X445,370,363,353,74.2
+Bronx Engineering and Technology Academy,Bronx,X399,404,382,369,74.0
+Evander Childs Educational Campus,Bronx,X490,378,361,348,
+New Day Academy,Bronx,X490,339,349,341,
+Laboratory School of Finance and Technology,Bronx,X490,397,392,381,71.1
+Bronx Aerospace High School,Bronx,X490,397,379,371,83.7
+High School of World Cultures,Bronx,X490,372,362,349,70.0
+Fannie Lou Hamer Freedom High School,Bronx,X396,371,377,366,71.0
+Highbridge Green School,Bronx,X396,353,363,353,66.7
+New Heights Academy Charter School,Bronx,X396,389,385,370,89.4
+Bronx Compass High School,Bronx,X396,380,369,363,75.8
+Samuel Gompers Career and Technical Education High School,Bronx,X085,370,361,349,
+Bronx Health Sciences High School,Bronx,X540,378,394,383,82.8
+The Domain,Bronx,X540,349,358,345,
+Discovery High School,Bronx,X540,363,359,349,
+International Community High School,Bronx,X540,356,318,296,98.9
+Alfred E. Smith Career and Technical Education High School,Bronx,X120,390,370,358,
+Hostos-Lincoln Academy of Science,Bronx,X120,393,388,374,83.6
+Mott Haven Village Preparatory High School,Bronx,X120,354,363,347,67.9
+University Heights Secondary School,Bronx,X120,367,367,349,67.0
+Bronx Academy of Health Careers,Bronx,X120,371,386,373,73.7
+Urban Assembly School for Applied Math and Science,Bronx,X120,403,375,360,69.3
+Academy for Language and Technology,Bronx,X120,348,345,330,86.0
+Sotomayor High School,Bronx,X430,367,359,348,
+Franz Sigel High School,Bronx,X430,346,340,324,
+Dreamyard Preparatory School,Bronx,X430,368,383,374,68.9
+Morris High School Educational Campus,Bronx,X051,354,347,336,
+New World High School,Bronx,X051,395,375,357,96.2
+Christopher Columbus High School,Bronx,X390,393,381,367,66.0
+Pelham Lane Preparatory School,Bronx,X390,359,358,344,78.6
+Fordham High School for the Arts,Bronx,X390,366,385,377,60.2
+Bronx Overall Educational Development,Bronx,X390,355,365,349,
+Mount Hope High School,Bronx,X390,346,351,339,75.5
+School for Excellence,Bronx,X390,352,352,338,70.2
+Grace Dodge Career and Technical Education High School,Bronx,X125,363,358,344,
+Bronx Academy for Software Engineering,Bronx,X425,396,390,376,77.8
+New Vision Charter High School for Humanities III,Bronx,X425,380,393,382,91.8
+Explorations Academy,Bronx,X425,352,362,349,76.2
+Energy Tech High School,Bronx,X425,400,381,365,75.0
+Community School for Social Justice,Bronx,X425,374,383,371,72.1
+Eagle Academy for Young Men II,Bronx,X425,374,356,342,76.6
+Eagle Academy for Young Men of Harlem,Bronx,X200,375,360,344,76.1
+Fordham Leadership Academy for Business and Technology,Bronx,X200,375,367,352,76.3
+PS 154 Harriet Tubman,Bronx,X200,338,351,334,
+Bronx River High School,Bronx,X200,378,358,344,73.5
+West Bronx Academy for the Future,Bronx,X200,374,377,362,
+Dewitt Clinton High School,Bronx,X610,396,380,368,77.0
+Bronx High School of Science,Bronx,X445,614,587,584,96.9
+New Visions Charter High School for Advanced Math and Science,Bronx,X445,494,449,441,97.6
+Pathways to Graduation,Bronx,X445,338,363,348,
+Urban Science Academy High School,Bronx,X595,370,372,358,56.0
+Academy for Conservation and the Environment,Bronx,X595,381,387,374,66.7
+Kingsbridge International High School,Bronx,X595,374,330,313,98.1
+PS/MS 194,Bronx,X595,349,362,347,
+New Heights Academy Charter School,Bronx,X595,387,383,369,
+John Philip Sousa Middle School,Bronx,X595,408,421,416,57.1
+Fordham Preparatory School,Bronx,X390,591,597,586,
+IN-Tech Academy MS/HS 286,Bronx,X280,404,402,394,75.4
+Pelham Preparatory Academy,Bronx,X280,380,389,379,63.3
+James Monroe High School,Bronx,X280,356,347,332,72.0
+Stevenson Campus,Bronx,X490,356,346,330,
+George Washington High School Campus,Bronx,X009,371,364,351,
+Clara Barton High School,Brooklyn,K455,405,403,389,78.6
+Prospect Heights High School,Brooklyn,K455,363,352,339,
+Brooklyn Academy High School,Brooklyn,K455,344,338,321,
+Park Slope Collegiate,Brooklyn,K455,439,459,453,79.5
+Medgar Evers College Preparatory School,Brooklyn,K455,487,462,459,90.5
+Brooklyn Secondary School for Collaborative Studies,Brooklyn,K455,431,451,448,71.2
+World Academy for Total Community Health High School,Brooklyn,K455,373,370,359,
+Academy of Hospitality and Tourism,Brooklyn,K455,384,372,361,56.3
+KIPP AMP Charter School,Brooklyn,K455,396,388,380,97.1
+City Polytechnic High School of Engineering Architecture and Technology,Brooklyn,K455,430,415,402,74.9
+Brooklyn Collegiate A College Board School,Brooklyn,K455,412,401,388,71.7
+High School of Telecommunication Arts and Technology,Brooklyn,K455,429,416,411,79.7
+Automotive High School,Brooklyn,K455,371,352,340,
+High School for Youth and Community Development,Brooklyn,K455,349,351,341,
+Fort Hamilton High School,Brooklyn,K250,412,400,394,91.7
+George W. Wingate High School,Brooklyn,K520,381,367,352,73.6
+Erasmus Hall High School,Brooklyn,K520,371,360,344,
+Paul Robeson High School,Brooklyn,K560,353,342,326,
+East New York Family Academy,Brooklyn,K560,356,353,335,75.0
+Thomas Jefferson High School,Brooklyn,K560,340,332,316,71.0
+Multicultural High School,Brooklyn,K560,363,346,327,91.1
+Benjamin Franklin High School,Brooklyn,K560,381,357,345,72.5
+Olympus Academy,Brooklyn,K560,344,338,322,
+Academy for Environmental Leadership,Brooklyn,K560,374,380,367,70.9
+Pan American International High School at Monroe,Brooklyn,K560,382,327,304,97.0
+Collegiate Academy Charter School,Brooklyn,K560,416,405,397,93.5
+Ocean Hill Collegiate Charter School,Brooklyn,K560,396,394,384,97.3
+Excellence Girls Charter School,Brooklyn,K560,396,387,375,98.8
+Brownsville Academy High School,Brooklyn,K560,364,366,355,57.9
+Pathways in Technology Early College High School,Brooklyn,K560,450,418,408,72.6
+KIPP NYC Washington Heights Academy,Brooklyn,K560,396,396,388,94.1
+Boys and Girls High School,Brooklyn,K560,355,345,329,
+New Heritage High School,Brooklyn,K560,363,364,351,
+Innovation Diploma Plus,Brooklyn,K560,348,346,332,
+Brooklyn School for Law and Justice,Brooklyn,K560,360,360,345,60.2
+Canarsie High School,Brooklyn,K420,381,367,351,72.6
+New Utopia Middle/High School,Brooklyn,K420,336,338,324,
+Brooklyn Academy High School,Brooklyn,K420,349,346,331,
+High School for Public Safety,Brooklyn,K420,373,358,346,58.1
+Excel Program,Brooklyn,K420,336,338,322,
+George Wingate Campus High School,Brooklyn,K420,349,350,335,
+New Brooklyn Arts and Science High School,Brooklyn,K420,389,384,371,75.9
+New Visions Charter High School for the Humanities,Brooklyn,K420,380,383,375,94.4
+The School for Legal Studies,Brooklyn,K460,368,373,358,62.0
+Bushwick Community High School,Brooklyn,K390,332,337,323,
+Bushwick Leaders High School for Academic Excellence,Brooklyn,K390,379,373,359,76.3
+Bushwick High School,Brooklyn,K390,358,357,341,70.7
+The Academy for College Preparation and Career Exploration,Brooklyn,K390,395,392,381,
+Middle College High School at Edwin Gould,Brooklyn,K392,395,410,401,76.7
+Maspeth High School,Queens,Q975,404,397,384,72.9
+Liberty Avenue Middle School,Queens,Q150,406,401,388,
+Liberation Diploma Plus,Queens,Q150,348,345,330,
+Success Academy High School - Bronx 1,Bronx,X445,606,563,557,97.6
+Baychester Academy,Bronx,X445,378,376,363,73.6
+Bronxdale High School,Bronx,X490,365,357,344,73.0
+Urban Scholars Community School,Bronx,X490,349,352,340,67.5
+High School for Medical Science,Bronx,X540,376,380,364,72.2
+Longwood Preparatory Academy,Bronx,X600,359,360,347,77.0
+Port Richmond High School,Staten Island,R075,403,398,388,68.7
+Curtis High School,Staten Island,R040,392,384,374,65.8
+New Dorp High School,Staten Island,R080,406,398,388,68.5
+Tottenville High School,Staten Island,R040,429,418,413,80.7
+Susan Wagner High School,Staten Island,R080,425,420,415,82.2
+Staten Island Technical High School,Staten Island,R080,631,587,584,97.6
+McKee Career and Technical Education High School,Staten Island,R040,377,368,358,62.1
+Staten Island Academy,Staten Island,R040,549,553,556,
+Ralph R. McKee Career and Technical Education High School,Staten Island,R040,390,379,371,
+Petrides Educational Complex,Staten Island,R040,433,424,419,77.7
+Paul Robeson Campus High School,Brooklyn,K560,370,359,345,66.4
+High School for Innovation in Advertising and Media,Brooklyn,K560,389,386,373,69.1
+Urban Assembly Academy of Civic Engagement,Brooklyn,K560,361,371,357,66.7
+The Brooklyn Latin School,Brooklyn,K560,553,573,574,99.3
+Science Skills Center High School for Science Technology and the Creative Arts,Brooklyn,K560,388,378,366,73.5
+Frederick Douglass Academy VII High School,Brooklyn,K560,357,362,349,72.0
+Leaders in Technology,Brooklyn,K560,355,362,349,68.9
+J.H.S. 126 William Anning,Brooklyn,K490,378,369,356,75.5
+I.S. 2 Meyer Levin,Brooklyn,K490,390,387,374,
+Hudson High School of Learning Technologies,Manhattan,M440,391,393,378,46.6
+Essex Street Academy,Manhattan,M445,396,413,390,79.9
+New Explorations into Science Technology and Math High School,Manhattan,M022,643,598,599,
+High School for Health Professions and Human Services,Manhattan,M475,446,440,427,86.2
+Institute for Collaborative Education,Manhattan,M475,504,548,542,78.9
+High School of Fashion Industries,Manhattan,M440,404,427,420,59.9
+East Side Community High School,Manhattan,M390,432,416,409,57.4
+Manhattan Village Academy,Manhattan,M450,490,498,476,79.2
+Millennium High School,Manhattan,M824,578,563,570,95.0
+Queens High School for Language Studies,Queens,Q680,400,383,371,93.2
+Jamaica High School,Queens,Q480,347,343,330,
+Thomas A. Edison Career and Technical Education High School,Queens,Q265,387,371,363,65.2
+Robert H. Goddard High School of Communication Arts and Technology,Queens,Q265,409,407,399,61.3
+Springfield Gardens High School,Queens,Q265,358,347,338,
+Andrew Jackson High School,Queens,Q265,359,347,337,65.6
+Bayside High School,Queens,Q530,444,441,434,93.2
+Francis Lewis High School,Queens,Q530,432,414,406,87.4
+Benjamin N. Cardozo High School,Queens,Q490,432,416,406,84.8
+Newtown High School,Queens,Q400,405,392,384,
+William Cullen Bryant High School,Queens,Q400,397,387,377,74.4
+Richmond Hill High School,Queens,Q400,374,362,352,77.4
+Forest Hills High School,Queens,Q260,441,435,428,91.0
+Hillcrest High School,Queens,Q490,390,379,369,79.1
+Grover Cleveland High School,Queens,Q400,389,376,367,78.7
+John Adams High School,Queens,Q400,385,369,359,78.4
+August Martin High School,Queens,Q530,354,346,336,69.5
+John Bowne High School,Queens,Q530,406,393,384,82.3
+Flushing High School,Queens,Q460,396,384,375,83.8
+Maspeth High School,Queens,Q975,414,409,397,72.3
+James Madison High School,Brooklyn,K350,414,405,397,87.4
+John Dewey High School,Brooklyn,K350,410,400,390,
+Edward R. Murrow High School,Brooklyn,K350,431,426,422,85.0
+Midwood High School,Brooklyn,K420,468,462,456,89.4
+Abraham Lincoln High School,Brooklyn,K350,407,396,388,87.1
+William E. Grady Career and Technical Education High School,Brooklyn,K350,394,377,368,50.7
+Sheepshead Bay High School,Brooklyn,K350,412,399,391,83.4
+Mark Twain Intermediate School for the Gifted and Talented,Brooklyn,K350,
+Leon M. Goldstein High School for the Sciences,Brooklyn,K350,560,543,541,97.1
+Coney Island Preparatory Public Charter School,Brooklyn,K350,414,428,422,96.7
+Rockaway Park High School for Environmental Sustainability,Queens,Q530,400,387,379,52.9
+Far Rockaway High School,Queens,Q530,357,351,341,71.1
+Beach Channel High School,Queens,Q530,383,371,361,56.6
+Arverne Community School,Queens,Q530,349,351,340,
+Urban Assembly School for Emergency Management,Queens,Q870,393,400,390,71.1
+High School for Construction Trades Engineering and Architecture,Queens,Q400,391,378,369,59.2
+International Community High School,Queens,Q425,365,319,296,97.1
+High School for Arts and Business,Queens,Q425,390,374,364,72.5
+William C. Bryant High School,Queens,Q425,395,389,379,72.9
+James Hillhouse High School,Queens,Q425,381,374,364,76.0
+Frank Sinatra School of the Arts High School,Queens,Q460,481,504,514,80.2
+Luis Munoz Marin Educational Complex,Queens,Q460,376,362,354,
+Woodside High School,Queens,Q460,380,370,360,69.4
+Hunter's Point Community Middle School,Queens,Q460,385,371,361,73.7
+Long Island City High School,Queens,Q460,393,376,367,80.7
+Robert F. Kennedy Community High School,Queens,Q460,388,374,364,
+Academy of American Studies,Queens,Q460,432,421,415,83.0
+Queens Vocational and Technical High School,Queens,Q440,380,364,352,60.0
+Hillside Arts and Letters Academy,Queens,Q525,384,376,366,80.7
+Central Park East High School,Manhattan,M282,372,386,374,
+PS 648 - The Audubon School,Manhattan,M327,353,358,344,
+High School of Computers and Technology,Bronx,X540,366,360,348,
+Frederick Douglass Academy IV High School,Bronx,X200,372,374,362,
+Bronx Early College Academy for Teaching and Learning,Bronx,X200,404,396,386,91.3
+Morris Academy for Collaborative Studies,Bronx,X200,372,372,360,79.5
+Collegiate Institute for Math and Science,Bronx,X370,388,383,373,73.1
+Walton High School,Bronx,X370,373,364,352,76.1
+John F. Kennedy Educational Campus,Bronx,X370,371,366,354,
+High School for Community Leadership,Bronx,X370,368,370,357,
+New Visions Charter High School for Humanities II,Bronx,X370,375,386,374,92.6
+New World High School,Bronx,X051,396,376,358,95.5
+PS/MS 2 Meyer London,Bronx,X051,374,373,361,
+Community School for Social Justice,Bronx,X051,376,378,367,74.6
+Creston Academy,Bronx,X051,370,374,361,72.0
+KIPP NYC Washington Heights Academy,Bronx,X051,396,395,387,95.3
+Math Science Research and Technology Magnet High School at Harry S. Truman,Bronx,X010,396,386,375,80.1
+Urban Assembly for Wildlife Conservation,Bronx,X010,384,382,370,70.4
+Young Women's Leadership School of the Bronx,Bronx,X010,399,410,399,84.5
+Belmont Preparatory High School,Bronx,X010,369,371,359,77.2
+Crotona Academy High School,Bronx,X010,368,372,359,75.6
+New Horizons School and Academy,Bronx,X010,356,358,347,
+Mott Haven Educational Complex,Bronx,X120,356,348,335,
+Columbia Secondary School for Math Science and Engineering,Manhattan,M109,609,597,600,90.8
+Bard High School Early College Queens,Queens,Q460,634,648,647,77.0
+NYC iSchool,Manhattan,M450,468,489,491,77.2
+Urban Assembly for Applied Math and Science,Bronx,X120,406,381,366,71.3
+Young Women's Leadership School,Manhattan,M282,480,476,475,88.5
+Manhattan Business Academy,Manhattan,M282,374,372,357,40.2
+Manhattan Center for Science and Mathematics,Manhattan,M390,483,461,456,85.3
+Metropolitan Diploma Plus,Manhattan,M390,351,361,347,
+The Young Women's Leadership School of East Harlem,Manhattan,M149,458,479,477,97.0
+Democracy Prep Charter School,Manhattan,M149,400,398,389,97.5
+Inwood Early College for Health and Information Technologies,Manhattan,M327,390,388,375,80.3
+Urban Assembly School for Law and Justice,Brooklyn,K420,413,415,405,74.4
+Murry Bergtraum High School for Business Careers,Manhattan,M440,380,358,358,
+High School for Environmental Studies,Manhattan,M485,451,452,440,72.4
+Stuyvesant High School,Manhattan,M485,700,589,592,97.0
+Beacon School,Manhattan,M450,552,574,578,56.9
+Fashion Industries High School,Manhattan,M440,411,429,422,59.5
+Frank McCourt High School,Manhattan,M450,468,481,476,65.9
+Murray Hill Academy,Manhattan,M282,394,381,365,28.0
+East-West School of International Studies,Queens,Q140,460,455,453,90.5
+Townsend Harris High School,Queens,Q140,608,620,623,99.6
+Queens High School for Language Studies,Queens,Q680,399,381,370,93.5
+Queens High School of Teaching Liberal Arts and the Sciences,Queens,Q680,434,426,417,88.7
+International High School at LaGuardia Community College,Queens,Q425,384,325,304,99.0
+High School for Public Service Heroes of New York,Brooklyn,K455,378,377,364,74.1
+Leadership and Public Service High School,Manhattan,M440,421,427,415,70.1
+Bronx Prep Charter School,Bronx,X445,466,458,452,99.1
+West Brooklyn Community High School,Brooklyn,K455,341,349,336,
+Frederick Douglass Academy II High School,Brooklyn,K490,421,424,413,82.8
+Excellence Boys Charter School of Bedford Stuyvesant,Brooklyn,K490,421,415,405,99.3
+Explore Excel Charter School,Brooklyn,K490,391,387,378,96.4
+Urban Dove Team Charter School,Brooklyn,K490,341,345,333,
+Academy of Innovative Technology,Brooklyn,K490,382,374,363,71.2
+H.S. 595 Academy of Hospitality and Tourism,Brooklyn,K490,368,364,354,
+ACORN Community High School,Brooklyn,K490,389,388,376,78.5
+Brooklyn School for Career Development,Brooklyn,K490,359,356,342,
+Paul Robeson High School,Brooklyn,K490,365,358,345,65.9
+Medgar Evers College Preparatory School,Brooklyn,K455,483,460,456,91.4
+M.S./H.S. 255 Rachel Carson,Brooklyn,K485,394,392,382,78.0
+Global Learning Collaborative,Brooklyn,K485,418,421,410,77.4
+Brooklyn Democracy Academy,Brooklyn,K485,354,361,348,
+Sunset Park High School,Brooklyn,K485,391,379,369,77.4
+The High School for Enterprise Business and Technology,Brooklyn,K485,418,413,402,73.1
+NuVisions in Education Charter School,Brooklyn,K485,376,370,360,
+P.S. 386 Ocean Hill Elementary School,Brooklyn,K485,371,374,363,
+New Lots Academy,Brooklyn,K485,364,363,352,
+The Brooklyn International High School,Brooklyn,K485,383,334,315,97.2
+Brooklyn Bridge Academy,Brooklyn,K485,361,362,351,
+Explore Charter School,Brooklyn,K485,401,397,387,98.2
+Bushwick Leaders' High School for Academic Excellence,Brooklyn,K390,380,374,360,
+The Brooklyn Latin School,Brooklyn,K560,553,573,573,99.1
+Williamsburg High School for Architecture and Design,Brooklyn,K390,393,389,376,65.0
+Academy of Innovative Technology,Brooklyn,K390,388,384,371,74.3
+Metropolitan Charter School,Brooklyn,K390,390,394,381,87.5
+Williamsburg Preparatory School,Brooklyn,K390,414,413,402,76.7
+Bushwick High School,Brooklyn,K390,361,361,346,72.0
+Transit Tech Career and Technical Education High School,Brooklyn,K390,381,373,362,55.9
+Brooklyn Theatre Arts High School,Brooklyn,K390,370,384,373,64.4
+ATLAS Academy,Brooklyn,K390,363,370,358,
+Uncommon Charter High School,Brooklyn,K560,453,450,442,100.0
+Cobble Hill School of American Studies,Brooklyn,K455,433,434,422,82.2
+Park Slope Collegiate,Brooklyn,K455,441,461,454,80.2
+Secondary School for Journalism,Brooklyn,K455,378,383,371,62.6
+Brooklyn Collegiate A College Board School,Brooklyn,K455,416,404,390,72.6
+High School for Innovation in Advertising and Media,Brooklyn,K560,390,389,376,69.8
+High School for Civil Rights,Brooklyn,K560,370,366,354,
+Liberation Diploma Plus,Brooklyn,K560,348,346,331,
+Brooklyn Bridge Academy,Brooklyn,K560,363,363,352,
+Kingsborough Early College School,Brooklyn,K420,419,423,415,74.5
+International High School at Prospect Heights,Brooklyn,K455,370,317,296,92.0
+Integrity Charter School,Brooklyn,K390,418,411,399,94.8
+Leaders of Tomorrow Charter High School,Brooklyn,K560,385,387,374,92.3
+Packer Collegiate Institute,Brooklyn,K420,
+The High School of Fashion Industries,Manhattan,M440,405,428,421,57.6
+High School for Math Science and Engineering at City College,Manhattan,M097,729,580,579,92.2
+Bronx High School of Science,Bronx,X445,622,590,587,97.2
+New Visions Charter High School for Advanced Math and Science,Bronx,X445,498,451,444,98.2
+Staten Island Technical High School,Staten Island,R080,640,590,588,97.8
